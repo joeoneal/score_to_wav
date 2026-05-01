@@ -1,0 +1,54 @@
+# Build dependencies
+*.d
+
+# Compiled object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+program-*/[A-Za-z0-9_-]*
+!program-*/*.cpp
+!program-*/Makefile
+scoretester/test
+
+# Editor droppings
+*~
+*.swp
+.vscode
+
+# OS gunk
+.DS_Store
+._*
+
+# Generated project outputs
+include/
+lib/
+*.wav
+*.score
+
+# Local GitHub metadata
+.github
